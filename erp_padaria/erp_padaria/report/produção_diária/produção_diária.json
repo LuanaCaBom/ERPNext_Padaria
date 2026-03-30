@@ -1,0 +1,32 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-02-20 08:21:42.069673",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 5,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-03-30 11:17:37.338842",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Produ\u00e7\u00e3o Di\u00e1ria",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT \r\n    name AS \"Ordem:Link/Work Order:150\",\r\n    production_item AS \"Produto:Link/Item:200\",\r\n    qty AS \"Qtd Planejada:Float:100\",\r\n    produced_qty AS \"Qtd Produzida:Float:100\",\r\n    status AS \"Status:Data:120\",\r\n    actual_start_date AS \"In\u00edcio:Datetime:150\",\r\n    actual_end_date AS \"Fim:Datetime:150\"\r\nFROM `tabWork Order`\r\nWHERE DATE(planned_start_date) = CURDATE()\r\nORDER BY actual_start_date",
+ "ref_doctype": "Work Order",
+ "report_name": "Produ\u00e7\u00e3o Di\u00e1ria",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "Manufacturing User"
+  },
+  {
+   "role": "Stock User"
+  }
+ ],
+ "timeout": 0
+}

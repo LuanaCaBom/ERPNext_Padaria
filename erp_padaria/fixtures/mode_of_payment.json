@@ -1,0 +1,84 @@
+[
+ {
+  "accounts": [],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Cheque",
+  "modified": "2026-02-09 19:19:42.355874",
+  "name": "Cheque",
+  "type": "Bank"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Gestão Empresarial",
+    "default_account": "Caixa - GE",
+    "parent": "Cash",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Cash",
+  "modified": "2026-02-19 19:23:38.860218",
+  "name": "Cash",
+  "type": "Cash"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Gestão Empresarial",
+    "default_account": "Bancos - GE",
+    "parent": "Credit Card",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Credit Card",
+  "modified": "2026-02-19 19:26:04.289993",
+  "name": "Credit Card",
+  "type": "Bank"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Gestão Empresarial",
+    "default_account": "Bancos - GE",
+    "parent": "Debit Card",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "Debit Card",
+  "modified": "2026-02-19 19:25:52.355512",
+  "name": "Debit Card",
+  "type": "Bank"
+ },
+ {
+  "accounts": [
+   {
+    "company": "Gestão Empresarial",
+    "default_account": "Bancos - GE",
+    "parent": "PIX",
+    "parentfield": "accounts",
+    "parenttype": "Mode of Payment"
+   }
+  ],
+  "docstatus": 0,
+  "doctype": "Mode of Payment",
+  "enabled": 1,
+  "mode_of_payment": "PIX",
+  "modified": "2026-02-19 19:26:15.635303",
+  "name": "PIX",
+  "type": "Bank"
+ }
+]

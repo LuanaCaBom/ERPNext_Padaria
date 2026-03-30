@@ -1,0 +1,35 @@
+{
+ "attach_files": "",
+ "attach_print": 0,
+ "channel": "Email",
+ "condition": "doc.actual_qty < 10 and doc.actual_qty > 0 and not doc.item_code.startswith(\"PA-\")",
+ "creation": "2026-02-24 14:56:26.695655",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Bin",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "\n<div style=\"padding: 20px; font-family: 'Segoe UI', Arial, sans-serif; max-width: 600px; margin: 0 auto; border: 2px solid #dc3545; border-radius: 8px;\">\n    <!-- Cabe\u00e7alho Vermelho -->\n    <div style=\"background-color: #dc3545; padding: 20px; border-radius: 8px 8px 0 0; text-align: center;\">\n        <h2 style=\"color: white; margin: 0; font-size: 24px;\">\u26a0\ufe0f ATEN\u00c7\u00c3O: ESTOQUE BAIXO</h2>\n    </div>\n    \n    <!-- Corpo do Email -->\n    <div style=\"padding: 25px; background-color: #ffffff;\">\n        <p style=\"font-size: 16px; color: #333; margin-top: 0;\">O item abaixo foi movimentado e est\u00e1 com estoque baixo:</p>\n        \n        <table style=\"width: 100%; border-collapse: collapse; margin: 20px 0; background-color: #f8f9fa;\">\n            <tr>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; width: 40%; font-weight: bold; background-color: #e9ecef;\">C\u00f3digo do Item:</td>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; background-color: white;\">{{ doc.item_code }}</td>\n            </tr>\n            <tr>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; font-weight: bold; background-color: #e9ecef;\">Quantidade Movimentada:</td>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; background-color: white; color: #dc3545; font-weight: bold;\">{{ doc.actual_qty }}</td>\n            </tr>\n            <tr>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; font-weight: bold; background-color: #e9ecef;\">Armaz\u00e9m:</td>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; background-color: white;\">{{ doc.warehouse }}</td>\n            </tr>\n            <tr>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; font-weight: bold; background-color: #e9ecef;\">Tipo de Movimento:</td>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; background-color: white;\">{{ doc.voucher_type }}</td>\n            </tr>\n            <tr>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; font-weight: bold; background-color: #e9ecef;\">Data/Hora:</td>\n                <td style=\"padding: 12px; border: 1px solid #dee2e6; background-color: white;\">{{ doc.posting_date }} {{ doc.posting_time }}</td>\n            </tr>\n        </table>\n        \n        <!-- Rodap\u00e9 -->\n        <div style=\"margin-top: 30px; padding-top: 20px; border-top: 1px solid #dee2e6; text-align: center; color: #6c757d; font-size: 12px;\">\n            <p>Este \u00e9 um alerta autom\u00e1tico do sistema ERPNext</p>\n            <p>Para configurar os n\u00edveis de estoque, acesse: Itens > Reorder Levels</p>\n        </div>\n    </div>\n</div>\n",
+ "message_type": "Markdown",
+ "modified": "2026-03-30 11:15:17.415222",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Alerta Estoque Baixo - Padaria",
+ "owner": "Administrator",
+ "recipients": [
+  {
+   "cc": "luacabom@gmail.com",
+   "receiver_by_document_field": "",
+   "receiver_by_role": ""
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "sender": "Notifica\u00e7\u00f5es Sistema",
+ "sender_email": "luacabom@gmail.com",
+ "subject": "\u26a0\ufe0f Estoque Baixo: {{ doc.item_code }}",
+ "value_changed": "actual_qty"
+}

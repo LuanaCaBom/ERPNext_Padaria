@@ -1,0 +1,30 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-02-20 16:35:46.295526",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 2,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-03-30 11:19:28.311327",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Alerta Vencimento Produtos",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT \r\n    i.item_name AS \"Produto:Data:200\",\r\n    b.name AS \"Lote:Link/Batch:120\",\r\n    b.batch_qty AS \"Quantidade:Float:80\",\r\n    b.expiry_date AS \"Validade:Date:100\",\r\n    DATEDIFF(b.expiry_date, CURDATE()) AS \"Dias Restantes:Int:80\",\r\n    CASE \r\n        WHEN DATEDIFF(b.expiry_date, CURDATE()) <= 2 THEN '\ud83d\udd34 Vence Hoje/Amanh\u00e3'\r\n        WHEN DATEDIFF(b.expiry_date, CURDATE()) <= 5 THEN '\ud83d\udfe1 Vence em breve'\r\n        ELSE '\ud83d\udfe2 OK'\r\n    END AS \"Status:Data:120\"\r\nFROM `tabBatch` b\r\nINNER JOIN `tabItem` i ON b.item = i.name\r\nWHERE b.expiry_date IS NOT NULL\r\n    AND b.batch_qty > 0\r\n    AND b.expiry_date <= DATE_ADD(CURDATE(), INTERVAL 7 DAY)\r\nORDER BY b.expiry_date",
+ "ref_doctype": "Scheduler Event",
+ "report_name": "Alerta Vencimento Produtos",
+ "report_script": "# Vers\u00e3o configur\u00e1vel: alerta com 3, 5 ou 7 dias de anteced\u00eancia\r\ndias_antecedencia = 3  # Altere para 5 ou 7 conforme necessidade\r\nexpiry_date = frappe.utils.add_days(frappe.utils.nowdate(), dias_antecedencia)\r\n\r\nexpiring_items = frappe.db.sql(\"\"\"\r\n    SELECT \r\n        i.item_name,\r\n        b.name as batch_no,\r\n        b.batch_qty as actual_qty,\r\n        b.expiry_date,\r\n        b.item as item_code\r\n    FROM `tabBatch` b\r\n    JOIN `tabItem` i ON b.item = i.name\r\n    WHERE b.expiry_date BETWEEN CURDATE() AND %s\r\n        AND b.batch_qty > 0\r\n    ORDER BY b.expiry_date\r\n\"\"\", (expiry_date,), as_dict=1)\r\n\r\nif expiring_items:\r\n    message = f\"<h3>\ud83d\udd14 Produtos que vencem em at\u00e9 {dias_antecedencia} dias:</h3>\"\r\n    message += \"<table style='width:100%; border-collapse: collapse; font-family: Arial;'>\"\r\n    message += \"<tr style='background: #ff6b6b; color: white;'>\"\r\n    message += \"<th style='padding: 10px; border: 1px solid #ddd;'>Produto</th>\"\r\n    message += \"<th style='padding: 10px; border: 1px solid #ddd;'>Lote</th>\"\r\n    message += \"<th style='padding: 10px; border: 1px solid #ddd;'>Quantidade</th>\"\r\n    message += \"<th style='padding: 10px; border: 1px solid #ddd;'>Validade</th>\"\r\n    message += \"<th style='padding: 10px; border: 1px solid #ddd;'>Dias Restantes</th>\"\r\n    message += \"</tr>\"\r\n    \r\n    for item in expiring_items:\r\n        dias = (item.expiry_date - frappe.utils.nowdate()).days\r\n        cor_fundo = \"#ffebee\" if dias <= 2 else \"#fff3e0\"\r\n        \r\n        message += f\"<tr style='background: {cor_fundo};'>\"\r\n        message += f\"<td style='padding: 10px; border: 1px solid #ddd;'>{item.item_name}</td>\"\r\n        message += f\"<td style='padding: 10px; border: 1px solid #ddd;'>{item.batch_no}</td>\"\r\n        message += f\"<td style='padding: 10px; border: 1px solid #ddd;'>{item.actual_qty}</td>\"\r\n        message += f\"<td style='padding: 10px; border: 1px solid #ddd;'>{item.expiry_date}</td>\"\r\n        message += f\"<td style='padding: 10px; border: 1px solid #ddd;'>{dias}</td>\"\r\n        message += f\"</tr>\"\r\n    \r\n    message += \"</table>\"\r\n    \r\n    # Enviar notifica\u00e7\u00e3o\r\n    frappe.publish_realtime(\r\n        event='msgprint',\r\n        message=message,\r\n        user='Administrator',\r\n        after_commit=True\r\n    )",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "timeout": 0
+}

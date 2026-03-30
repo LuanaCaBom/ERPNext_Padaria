@@ -1,0 +1,29 @@
+{
+ "add_total_row": 0,
+ "add_translate_data": 0,
+ "columns": [],
+ "creation": "2026-02-20 15:42:42.450372",
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 2,
+ "is_standard": "Yes",
+ "letter_head": null,
+ "modified": "2026-03-30 11:17:45.434236",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Produtos Pr\u00f3ximos ao Vencimento",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT \r\n    i.item_name AS \"Produto:Data:200\",\r\n    b.name AS \"Lote:Link/Batch:120\",\r\n    b.batch_qty AS \"Qtd:Float:80\",\r\n    b.expiry_date AS \"Validade:Date:100\",\r\n    DATEDIFF(b.expiry_date, CURDATE()) AS \"Dias:Int:80\",\r\n    (\r\n        SELECT warehouse \r\n        FROM `tabStock Ledger Entry` \r\n        WHERE batch_no = b.name \r\n            AND actual_qty > 0 \r\n        LIMIT 1\r\n    ) AS \"Armaz\u00e9m:Link/Warehouse:150\"\r\nFROM `tabBatch` b\r\nINNER JOIN `tabItem` i ON b.item = i.name\r\nWHERE b.expiry_date IS NOT NULL\r\n    AND b.batch_qty > 0\r\n    AND b.expiry_date BETWEEN CURDATE() AND DATE_ADD(CURDATE(), INTERVAL 7 DAY)\r\nORDER BY b.expiry_date, i.item_name",
+ "ref_doctype": "Batch",
+ "report_name": "Produtos Pr\u00f3ximos ao Vencimento",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "Item Manager"
+  }
+ ],
+ "timeout": 0
+}

@@ -1,0 +1,273 @@
+{
+ "charts": [
+  {
+   "chart_name": "Itens por Categoria",
+   "label": "Itens por Categoria"
+  }
+ ],
+ "content": "[{\"id\":\"6zdcAA0Fin\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Estoque Padaria</span>\",\"col\":12}},{\"id\":\"yUMr03acAw\",\"type\":\"card\",\"data\":{\"card_name\":\"Produtos\",\"col\":4}},{\"id\":\"wO0psfpG_o\",\"type\":\"card\",\"data\":{\"card_name\":\"Movimenta\u00e7\u00e3o\",\"col\":4}},{\"id\":\"y_lzj1n1jD\",\"type\":\"card\",\"data\":{\"card_name\":\"Relat\u00f3rios\",\"col\":4}},{\"id\":\"d5i7XfalM-\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Itens por Categoria\",\"col\":12}},{\"id\":\"dOnZmZGEq6\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Valor em Estoque\",\"col\":3}},{\"id\":\"EFL06pizhX\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"trfvLqM6IW\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Novo Item\",\"col\":3}},{\"id\":\"aFWvRbu2cv\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lista de Itens\",\"col\":3}},{\"id\":\"YKZdSk_aLl\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Entrada Estoque\",\"col\":3}},{\"id\":\"9uwfHZn9m2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Saldo Estoque\",\"col\":3}}]",
+ "creation": "2026-03-07 09:38:29.858406",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "stock",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Estoque Padaria",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Produtos",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Item",
+   "link_count": 0,
+   "link_to": "Item",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Grupo do Item",
+   "link_count": 0,
+   "link_to": "Item Group",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pre\u00e7o do Item",
+   "link_count": 0,
+   "link_to": "Item Price",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Lista de Pre\u00e7os",
+   "link_count": 0,
+   "link_to": "Price List",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Lote",
+   "link_count": 0,
+   "link_to": "Batch",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Unidade de Medida",
+   "link_count": 0,
+   "link_to": "UOM",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Movimenta\u00e7\u00e3o",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Entrada de Estoque",
+   "link_count": 0,
+   "link_to": "Stock Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Reconcilia\u00e7\u00e3o de Estoque",
+   "link_count": 0,
+   "link_to": "Stock Reconciliation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Configura\u00e7\u00f5es de Estoque",
+   "link_count": 0,
+   "link_to": "Stock Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Nota de Entrega",
+   "link_count": 0,
+   "link_to": "Delivery Note",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Armaz\u00e9m",
+   "link_count": 0,
+   "link_to": "Warehouse",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Relat\u00f3rios",
+   "link_count": 5,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Saldo de Estoque",
+   "link_count": 0,
+   "link_to": "Stock Balance",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Raz\u00e3o de Estoque",
+   "link_count": 0,
+   "link_to": "Stock Ledger",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Stock Ledger Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consumo de Mat\u00e9ria-Prima",
+   "link_count": 0,
+   "link_to": "Consumo de Mat\u00e9ria-Prima",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Stock Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Alerta Vencimento Produtos",
+   "link_count": 0,
+   "link_to": "Alerta Vencimento Produtos",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Produtos Pr\u00f3ximos ao Vencimento",
+   "link_count": 0,
+   "link_to": "Produtos Pr\u00f3ximos ao Vencimento",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Batch",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-03-30 11:16:05.868760",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Estoque Padaria",
+ "number_cards": [
+  {
+   "label": "Valor em Estoque",
+   "number_card_name": "Valor em Estoque"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Gerente"
+  },
+  {
+   "role": "Funcion\u00e1rio"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 32.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Novo Item",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Lista de Itens",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Entrada Estoque",
+   "link_to": "Stock Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Saldo Estoque",
+   "link_to": "Stock Balance",
+   "report_ref_doctype": "Stock Ledger Entry",
+   "type": "Report"
+  }
+ ],
+ "title": "Estoque Padaria"
+}

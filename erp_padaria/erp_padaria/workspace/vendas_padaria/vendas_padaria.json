@@ -1,0 +1,312 @@
+{
+ "charts": [
+  {
+   "chart_name": "Top 10 Clientes",
+   "label": "Top 10 Clientes"
+  }
+ ],
+ "content": "[{\"id\":\"htYMat-2Zq\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Vendas Padaria</span>\",\"col\":12}},{\"id\":\"waCus6aMNq\",\"type\":\"card\",\"data\":{\"card_name\":\"Vendas\",\"col\":4}},{\"id\":\"voTsdL8zA9\",\"type\":\"card\",\"data\":{\"card_name\":\"Clientes\",\"col\":4}},{\"id\":\"PPvt_ahXIx\",\"type\":\"card\",\"data\":{\"card_name\":\"Relat\u00f3rios\",\"col\":4}},{\"id\":\"ictzt3VtTV\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Top 10 Clientes\",\"col\":12}},{\"id\":\"Agm6nUuGJx\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ticket M\u00e9dio\",\"col\":4}},{\"id\":\"nMqvrAtZH6\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Novo Cliente\",\"col\":3}},{\"id\":\"Dcb2m4OhYG\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Lista de Clientes\",\"col\":3}},{\"id\":\"QJxEAjFlEN\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nova Venda\",\"col\":3}},{\"id\":\"M5sa4KH-rb\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nova Despesa\",\"col\":3}},{\"id\":\"dWzrvNdANC\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Listar Despesas\",\"col\":3}}]",
+ "creation": "2026-03-07 09:14:45.720207",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "assets",
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Vendas Padaria",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Vendas",
+   "link_count": 9,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Perfil de Vendas",
+   "link_count": 0,
+   "link_to": "POS Profile",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Vendas",
+   "link_count": 0,
+   "link_to": "POS Invoice",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Cota\u00e7\u00e3o",
+   "link_count": 0,
+   "link_to": "Quotation",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Pedido de Venda",
+   "link_count": 0,
+   "link_to": "Sales Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Entrada de Pagamento",
+   "link_count": 0,
+   "link_to": "Payment Entry",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Nota de Entrega",
+   "link_count": 0,
+   "link_to": "Delivery Note",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Ordem de Compra",
+   "link_count": 0,
+   "link_to": "Purchase Order",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Recibo de Compra",
+   "link_count": 0,
+   "link_to": "Purchase Receipt",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Configura\u00e7\u00f5es Vendas",
+   "link_count": 0,
+   "link_to": "Selling Settings",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Clientes",
+   "link_count": 4,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Clientes",
+   "link_count": 0,
+   "link_to": "Customer",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Grupo de Cliente",
+   "link_count": 0,
+   "link_to": "Customer Group",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Contato",
+   "link_count": 0,
+   "link_to": "Contact",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Endere\u00e7o",
+   "link_count": 0,
+   "link_to": "Address",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Relat\u00f3rios",
+   "link_count": 6,
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Card Break"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "An\u00e1lise de Vendas",
+   "link_count": 0,
+   "link_to": "Sales Analytics",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Registro de Vendas por Item",
+   "link_count": 0,
+   "link_to": "Item-wise Sales Register",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Sales Invoice",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Alerta Vencimento Produtos",
+   "link_count": 0,
+   "link_to": "Alerta Vencimento Produtos",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Produtos Pr\u00f3ximos ao Vencimento",
+   "link_count": 0,
+   "link_to": "Produtos Pr\u00f3ximos ao Vencimento",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Batch",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Consumo de Mat\u00e9ria-Prima",
+   "link_count": 0,
+   "link_to": "Consumo de Mat\u00e9ria-Prima",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Stock Entry",
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Produ\u00e7\u00e3o Di\u00e1ria",
+   "link_count": 0,
+   "link_to": "Produ\u00e7\u00e3o Di\u00e1ria",
+   "link_type": "Report",
+   "onboard": 0,
+   "report_ref_doctype": "Work Order",
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-03-30 11:16:22.911703",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Vendas Padaria",
+ "number_cards": [
+  {
+   "label": "Ticket M\u00e9dio",
+   "number_card_name": "Ticket M\u00e9dio"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Gerente"
+  },
+  {
+   "role": "Caixa"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 30.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Lista de Clientes",
+   "link_to": "Customer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Nova Venda",
+   "link_to": "point-of-sale",
+   "stats_filter": "[]",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Nova Despesa",
+   "link_to": "Despesa da Padaria",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Novo Cliente",
+   "link_to": "Customer",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Listar Despesas",
+   "link_to": "Despesa da Padaria",
+   "stats_filter": "[]",
+   "type": "DocType"
+  }
+ ],
+ "title": "Vendas Padaria"
+}

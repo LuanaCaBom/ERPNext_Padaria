@@ -1,0 +1,74 @@
+[
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 19:19:49.517111",
+  "must_be_whole_number": 1,
+  "name": "Unit",
+  "uom_name": "Unit"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:51:17.646223",
+  "must_be_whole_number": 1,
+  "name": "dz",
+  "uom_name": "dz"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:50:08.575766",
+  "must_be_whole_number": 0,
+  "name": "pct",
+  "uom_name": "pct"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:49:48.880130",
+  "must_be_whole_number": 0,
+  "name": "ml",
+  "uom_name": "ml"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:49:38.027645",
+  "must_be_whole_number": 0,
+  "name": "g",
+  "uom_name": "g"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:49:43.675269",
+  "must_be_whole_number": 0,
+  "name": "L",
+  "uom_name": "L"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 20:50:53.016329",
+  "must_be_whole_number": 1,
+  "name": "un",
+  "uom_name": "un"
+ },
+ {
+  "docstatus": 0,
+  "doctype": "UOM",
+  "enabled": 1,
+  "modified": "2026-02-09 19:19:50.036636",
+  "must_be_whole_number": 0,
+  "name": "Kg",
+  "uom_name": "Kg"
+ }
+]

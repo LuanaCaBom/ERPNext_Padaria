@@ -1,0 +1,140 @@
+{
+ "charts": [
+  {
+   "chart_name": "Vendas por Categoria",
+   "label": "Vendas por Categoria"
+  },
+  {
+   "chart_name": "Vendas nos \u00daltimos 30 Dias",
+   "label": "Vendas nos \u00daltimos 30 Dias"
+  },
+  {
+   "chart_name": "Produ\u00e7\u00e3o por Item",
+   "label": "Produ\u00e7\u00e3o por Item"
+  },
+  {
+   "chart_name": "Despesas por Categoria",
+   "label": "Despesas por Categoria"
+  }
+ ],
+ "content": "[{\"id\":\"T-qTgcuRMg\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Dashboard Padaria</span>\",\"col\":12}},{\"id\":\"56Z_-QBIb1\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Total de Produtos\",\"col\":4}},{\"id\":\"fj1hoA98um\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Vendas do M\u00eas\",\"col\":4}},{\"id\":\"XCYV11RIcC\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Ordens em Produ\u00e7\u00e3o\",\"col\":4}},{\"id\":\"kdjMWuVTLa\",\"type\":\"number_card\",\"data\":{\"number_card_name\":\"Despesas do M\u00eas\",\"col\":4}},{\"id\":\"u_2IUskH0h\",\"type\":\"spacer\",\"data\":{\"col\":12}},{\"id\":\"8AgNqawVkY\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Vendas por Categoria\",\"col\":6}},{\"id\":\"5SSsc7lrcD\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Vendas nos \u00daltimos 30 Dias\",\"col\":6}},{\"id\":\"cdd3G7fD3J\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Produ\u00e7\u00e3o por Item\",\"col\":6}},{\"id\":\"OgoTzCS7HN\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Despesas por Categoria\",\"col\":6}},{\"id\":\"ugz4j-GWl2\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nova Venda\",\"col\":3}},{\"id\":\"g_AVX3KI_L\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Novo Produto\",\"col\":3}},{\"id\":\"rlxQX1T436\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nova Despesa\",\"col\":3}},{\"id\":\"08bnGHB5yg\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Entrada Estoque\",\"col\":3}},{\"id\":\"cAczLYOIoE\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Nova Ordem Produ\u00e7\u00e3o\",\"col\":4}},{\"id\":\"1FEYk_4LJk\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Relat\u00f3rio Produ\u00e7\u00e3o\",\"col\":3}},{\"id\":\"WlFNs-FUXO\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Inspe\u00e7\u00e3o De Qualidade Simples\",\"col\":5}},{\"id\":\"eGiYyZQFDS\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Ver Menu Web\",\"col\":3}}]",
+ "creation": "2026-03-07 08:51:59.816843",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "crm",
+ "idx": 1,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Dashboard Padaria",
+ "links": [],
+ "modified": "2026-03-30 11:14:57.451137",
+ "modified_by": "Administrator",
+ "module": "Erp Padaria",
+ "name": "Dashboard Padaria",
+ "number_cards": [
+  {
+   "label": "Total de Produtos",
+   "number_card_name": "Total de Produtos"
+  },
+  {
+   "label": "Vendas do M\u00eas",
+   "number_card_name": "Vendas do M\u00eas"
+  },
+  {
+   "label": "Ordens em Produ\u00e7\u00e3o",
+   "number_card_name": "Ordens em Produ\u00e7\u00e3o"
+  },
+  {
+   "label": "Despesas do M\u00eas",
+   "number_card_name": "Despesas do M\u00eas"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Gerente"
+  },
+  {
+   "role": "Caixa"
+  },
+  {
+   "role": "Funcion\u00e1rio"
+  },
+  {
+   "role": "Administrator"
+  }
+ ],
+ "sequence_id": 29.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Inspe\u00e7\u00e3o De Qualidade Simples",
+   "link_to": "Inspecao de Qualidade Simples",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Ver Menu Web",
+   "type": "URL",
+   "url": "/menu-padaria"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Nova Venda",
+   "link_to": "point-of-sale",
+   "stats_filter": "[]",
+   "type": "Page"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Novo Produto",
+   "link_to": "Item",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Nova Despesa",
+   "link_to": "Despesa da Padaria",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Entrada Estoque",
+   "link_to": "Stock Entry",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "New",
+   "label": "Nova Ordem Produ\u00e7\u00e3o",
+   "link_to": "Work Order",
+   "stats_filter": "[]",
+   "type": "DocType"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Relat\u00f3rio Produ\u00e7\u00e3o",
+   "link_to": "Work Order Summary",
+   "report_ref_doctype": "Work Order",
+   "type": "Report"
+  }
+ ],
+ "title": "Dashboard Padaria"
+}
